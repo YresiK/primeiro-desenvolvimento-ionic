@@ -1,0 +1,7 @@
+{
+  "name": "MeuAPP",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

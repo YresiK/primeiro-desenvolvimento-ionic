@@ -1,0 +1,30 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Sobre mim</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="perfil">
+    <img class="foto" src="assets/minhafoto.jpg" />
+
+    <h2>Gabriel da Silva Alves</h2>
+    <p class="curso">Análise e Desenvolvimento de Sistemas</p>
+  </div>
+
+  <ion-card>
+    <ion-card-content>
+      <p>
+        Olá! Sou estudante de ADS e atualmente estou aprendendo desenvolvimento mobile.
+        Este aplicativo foi desenvolvido como parte de uma atividade,
+        com o objetivo de praticar navegação entre telas e construção de interfaces.
+      </p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button expand="block" [routerLink]="['/home']">
+    Voltar
+  </ion-button>
+
+</ion-content>
